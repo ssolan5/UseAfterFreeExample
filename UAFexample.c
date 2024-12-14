@@ -1,7 +1,11 @@
 #include <stdio.h>
 #include <unistd.h>
+#include <stdlib.h>
+#include <string.h>
+
 #define BUFSIZER1 512
 #define BUFSIZER2 ((BUFSIZER1/2) - 8)
+
 int main(int argc, char **argv) {
 char *buf1R1;
 char *buf2R1;
